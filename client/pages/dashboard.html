@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Kodbank | Dashboard</title>
+    <link rel="stylesheet" href="/css/styles.css" />
+  </head>
+  <body>
+    <canvas id="confettiCanvas"></canvas>
+    <div class="background-orbit"></div>
+    <main class="card">
+      <header class="card-header">
+        <div class="logo">
+          <div class="logo-icon">
+            <span>K</span>
+          </div>
+          <div class="logo-text">
+            <span class="logo-text-title">Kodbank</span>
+            <span class="logo-text-subtitle">Customer dashboard</span>
+          </div>
+        </div>
+        <div class="badge">
+          <span class="badge-dot"></span>
+          <span>Live balance</span>
+        </div>
+      </header>
+
+      <section>
+        <h1 class="card-title">Your smart money hub</h1>
+        <p class="card-subtitle">
+          Check your current Kodbank balance with a single click. All requests are secured with JWT, HTTP-only cookies and
+          encrypted credentials.
+        </p>
+      </section>
+
+      <section class="actions">
+        <button id="checkBalanceBtn" class="btn-primary">
+          <span class="icon">₹</span>
+          <span>Check balance</span>
+        </button>
+        <button id="logoutBtn" class="btn-secondary">
+          <span class="icon">⏏</span>
+          <span>Sign out of Kodbank</span>
+        </button>
+      </section>
+
+      <section class="dashboard-balance" id="balanceContainer">
+        <div class="dashboard-balance-label">Available balance</div>
+        <div class="dashboard-balance-value" id="balanceValue">
+          <span class="currency">₹</span>
+          <span>0.00</span>
+        </div>
+        <p class="dashboard-meta">
+          This amount reflects your secured customer balance at Kodbank. All balances start at ₹100,000 for demo purposes.
+        </p>
+      </section>
+
+      <div class="status" id="dashboardStatus"></div>
+    </main>
+
+    <script src="/js/confetti.js"></script>
+    <script src="/js/dashboard.js"></script>
+  </body>
+</html>
+

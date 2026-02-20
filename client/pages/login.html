@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Kodbank | Login</title>
+    <link rel="stylesheet" href="/css/styles.css" />
+  </head>
+  <body>
+    <div class="background-orbit"></div>
+    <main class="card">
+      <header class="card-header">
+        <div class="logo">
+          <div class="logo-icon">
+            <span>K</span>
+          </div>
+          <div class="logo-text">
+            <span class="logo-text-title">Kodbank</span>
+            <span class="logo-text-subtitle">Secure Digital Banking</span>
+          </div>
+        </div>
+        <div class="badge">
+          <span class="badge-dot"></span>
+          <span>Secure access</span>
+        </div>
+      </header>
+
+      <section>
+        <h1 class="card-title">Welcome back to Kodbank</h1>
+        <p class="card-subtitle">
+          Sign in with your banking credentials to access your secure dashboard and view your live balance.
+        </p>
+      </section>
+
+      <form id="loginForm" class="form" autocomplete="off">
+        <div class="field">
+          <label for="username" class="field-label">Username</label>
+          <div class="field-control">
+            <input
+              id="username"
+              name="username"
+              class="field-input"
+              placeholder="Your Kodbank username"
+              required
+            />
+          </div>
+        </div>
+
+        <div class="field">
+          <label for="password" class="field-label">Password</label>
+          <div class="field-control">
+            <input
+              id="password"
+              type="password"
+              name="password"
+              class="field-input"
+              placeholder="Your password"
+              required
+            />
+          </div>
+        </div>
+
+        <div class="actions">
+          <button type="submit" class="btn-primary">
+            <span class="icon">🔐</span>
+            <span>Sign in securely</span>
+          </button>
+          <button type="button" class="btn-secondary" id="toRegister">
+            <span class="icon">➕</span>
+            <span>New here? Create a Kodbank account</span>
+          </button>
+        </div>
+      </form>
+
+      <div class="status" id="loginStatus"></div>
+    </main>
+
+    <script src="/js/login.js"></script>
+  </body>
+</html>
+

@@ -1,0 +1,134 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Kodbank | Register</title>
+    <link rel="stylesheet" href="/css/styles.css" />
+  </head>
+  <body>
+    <div class="background-orbit"></div>
+    <main class="card">
+      <header class="card-header">
+        <div class="logo">
+          <div class="logo-icon">
+            <span>K</span>
+          </div>
+          <div class="logo-text">
+            <span class="logo-text-title">Kodbank</span>
+            <span class="logo-text-subtitle">Secure Digital Banking</span>
+          </div>
+        </div>
+        <div class="badge">
+          <span class="badge-dot"></span>
+          <span>New customer</span>
+        </div>
+      </header>
+
+      <section>
+        <h1 class="card-title">Create your Kodbank account</h1>
+        <p class="card-subtitle">
+          Open an instant balance account with a default credit of ₹100,000 and experience smooth, modern digital banking.
+        </p>
+      </section>
+
+      <form id="registerForm" class="form" autocomplete="off">
+        <div class="form-row">
+          <div class="field">
+            <label for="uid" class="field-label">Customer ID (UID)</label>
+            <div class="field-control">
+              <input
+                id="uid"
+                name="uid"
+                class="field-input"
+                placeholder="e.g. KDB1001"
+                required
+              />
+            </div>
+            <p class="field-hint">Your unique Kodbank identifier.</p>
+          </div>
+          <div class="field">
+            <label for="username" class="field-label">Username</label>
+            <div class="field-control">
+              <input
+                id="username"
+                name="username"
+                class="field-input"
+                placeholder="Choose a username"
+                required
+              />
+            </div>
+          </div>
+        </div>
+
+        <div class="field">
+          <label for="email" class="field-label">Email</label>
+          <div class="field-control">
+            <input
+              id="email"
+              type="email"
+              name="email"
+              class="field-input"
+              placeholder="you@kodmail.com"
+              required
+            />
+          </div>
+        </div>
+
+        <div class="field">
+          <label for="phone" class="field-label">Phone</label>
+          <div class="field-control">
+            <input
+              id="phone"
+              name="phone"
+              class="field-input"
+              placeholder="+91-98765-43210"
+              required
+            />
+          </div>
+        </div>
+
+        <div class="form-row">
+          <div class="field">
+            <label for="password" class="field-label">Password</label>
+            <div class="field-control">
+              <input
+                id="password"
+                type="password"
+                name="password"
+                class="field-input"
+                placeholder="Create a strong password"
+                required
+              />
+            </div>
+          </div>
+          <div class="field">
+            <label for="role" class="field-label">Role</label>
+            <div class="field-control">
+              <select id="role" name="role" class="field-select" required>
+                <option value="Customer" selected>Customer</option>
+              </select>
+            </div>
+            <p class="field-hint">Only customer access is allowed for this portal.</p>
+          </div>
+        </div>
+
+        <div class="actions">
+          <button type="submit" class="btn-primary">
+            <span class="icon">✨</span>
+            <span>Open Kodbank account</span>
+          </button>
+          <button type="button" class="btn-secondary" id="toLogin">
+            <span class="icon">↩</span>
+            <span>Already registered? Sign in to Kodbank</span>
+          </button>
+        </div>
+      </form>
+
+      <div class="status" id="registerStatus"></div>
+    </main>
+
+    <script src="/js/register.js"></script>
+  </body>
+</html>
+
